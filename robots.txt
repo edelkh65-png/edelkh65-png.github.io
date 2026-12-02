@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edelkh65-png.github.io/hougaku-search/sitemap.xml
